@@ -176,7 +176,7 @@ img {
     cursor: pointer;
 }
 
-.social a:hover{
+.social a:hover {
     background-color: var(--first-color);
 }
 
@@ -375,7 +375,7 @@ img {
 
     .social {
         position: absolute;
-        bottom: -10%;
+        bottom: 4%;
     }
 
     .home-title::before,
@@ -444,6 +444,18 @@ img {
     }
 }
 
+@media screen and (max-width: 992px) {
+    .certificate-info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .social {
+        position: absolute;
+        bottom: -20%;
+        left: 39.5%;
+    }
+}
+
 @media screen and (max-width: 768px) {
 
     .nav-menu {
@@ -455,9 +467,8 @@ img {
         right: -1.25rem;
     }
 
-    .social {
-        position: absolute;
-        left: 40%;
+    .home-title p {
+        padding-right: 5.5rem;
     }
 
     .about-container,
@@ -466,8 +477,25 @@ img {
         grid-template-columns: 480px;
     }
 
+    .social {
+        position: absolute;
+        bottom: -15%;
+        left: 39.5%;
+    }
+
     .project-container {
         grid-template-columns: 380px;
+    }
+}
+
+@media (max-width: 576px) {
+    .certificate-info {
+        grid-template-columns: 1fr;
+    }
+
+    .certificate-nav button {
+        font-size: 12px;
+        padding: 6px 10px;
     }
 }
 
@@ -523,8 +551,8 @@ img {
 
     .social {
         position: absolute;
-        bottom: -33%;
-        left: 28%;
+        left: 33%;
+        margin-bottom: -3rem;
     }
 
     .info-list {
@@ -538,12 +566,16 @@ img {
     .resume-item {
         padding-left: 2.5rem;
     }
+} 
 
     @media screen and (max-width: 320px) {
         .social {
             position: absolute;
-            bottom: -46%;
-            left: 24%;
+            bottom: -23%;
+            left: 41%;
+        }
+
+        .social a{
+            font-size: auto;
         }
     }
-}

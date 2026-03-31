@@ -1,4 +1,4 @@
-import { FaHome, FaUser, FaFolderOpen, FaEnvelopeOpen } from 'react-icons/fa';
+import { FaHome, FaUser, FaFolderOpen, FaEnvelopeOpen, FaCertificate, FaAward } from 'react-icons/fa';
 import { RiBriefcase4Fill, RiGraduationCapFill } from 'react-icons/ri';
 
 import skillsImg1 from './assets/html-logo.svg';
@@ -35,6 +35,11 @@ import Theme5 from './assets/yellowgreen.png';
 import Theme6 from './assets/orange.png';
 import Theme7 from './assets/yellow.png';
 
+import certificate1 from './assets/intern-Certificate.jpg';
+import certificate2 from './assets/java-Certificate.jpg';
+import certificate3 from './assets/aws-Certificate.png';
+import certificate4 from './assets/python-Certificate.png';
+
 export const links = [
   {
     name: 'Home',
@@ -46,6 +51,12 @@ export const links = [
     name: 'About',
     icon: <FaUser className='nav-icon' />,
     path: '/about',
+  },
+
+  {
+    name: 'Certificate',
+    icon: <FaAward className='nav-icon' />,
+    path: '/certificate',
   },
 
   {
@@ -76,11 +87,11 @@ export const personalInfo = [
   },
   {
     title: 'CGPA : ',
-    description: ' 7.77 / 10',
+    description: ' 7 / 10',
   },
   {
     title: 'OCCUPTION : ',
-    description: 'Full Stack Java Developer & AWS Cloud Engineer',
+    description: 'Full-Stack & AWS Cloud Developer',
   },
   {
     title: 'ADDRESS : ',
@@ -95,7 +106,7 @@ export const personalInfo = [
     description: 'gouthamangoutham7@gmail.com',
   },
   {
-    title: 'OTHERS : ',
+    title: 'Contact : ',
     description: 'LinkedIn',
   },
   {
@@ -109,6 +120,7 @@ export const stats = [
     no: '3',
     title: 'Certificates <br /> Completed',
     link: 'View',
+    links: '/certificate',
   },
 
   {
@@ -394,5 +406,37 @@ export const themes = [
   {
     img: Theme7,
     hue: '42',
+  },
+];
+
+export const certificate = [
+  {
+    id: 1,
+    img: certificate2,
+    name: 'Java Full Stack',
+    duration: '6 Months',
+    mode: 'course',
+    description: "Completed Java full stack development with projects."
+  },
+  {
+    id: 2,
+    img: certificate3,
+    name: 'AWS Cloud Practiciner',
+    duration: '3 Months',
+    mode: 'course',
+  },
+  {
+    id: 3,
+    img: certificate4,
+    name: 'Python',
+    duration: '1 Month',
+    mode: 'course',
+  },
+  {
+    id: 4,
+    img: certificate1,
+    name: 'Java Full-Stack Internship',
+    duration: '3 Months',
+    mode: 'intern',
   },
 ];

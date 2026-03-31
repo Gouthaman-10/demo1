@@ -1,5 +1,6 @@
 import React from 'react'
-import Profile from '../../assets/portfolio-home.jpg'
+import Profile1 from '../../assets/portfolio-dark.jpg'
+import Profile2 from '../../assets/portfolio-light.jpg'
 import { Link } from 'react-router'
 import { RiArrowRightLine } from "react-icons/ri";
 import { FaLinkedin } from "react-icons/fa";
@@ -10,11 +11,11 @@ import './Home.css';
 const Home = () => {
   return (
     <section className="home-container grid">
-      <img src={Profile} alt="" className="home-img" />
+      <img src={Profile2} alt="" className="home-img" />
 
       <div className="home-content">
         <h1 className="home-title">
-          <span>I'm Gouthaman M</span> <br />Developer | Cloud
+          <span>I'm M Gouthaman</span> <br />Full-Stack & AWS<br /><p>Developer</p>
         </h1>
 
         <p className="home-description">

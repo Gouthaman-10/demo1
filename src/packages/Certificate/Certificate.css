@@ -1,0 +1,137 @@
+.certificate {
+    width: 100%;
+}
+
+/* NAVBAR */
+.certificate-nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    margin-top: 5rem;
+}
+
+.certificate-nav button {
+    padding: 8px 15px;
+    border: none;
+    background: #eee;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.certificate-nav button.active {
+    background: black;
+    color: white;
+}
+
+/* Section spacing */
+.certificate-course,
+.certificate-intern {
+    margin-top: 2rem;
+}
+
+/* Title */
+.section-title {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.section-subtitle {
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+/* GRID */
+.certificate-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* CARD */
+.certificate-data {
+    background: var(--container-color);
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* IMAGE */
+.certificate-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* TEXT */
+.certificate-name {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--title-color);
+}
+
+.certificate-duration {
+    font-size: 14px;
+    color: gray;
+}
+
+/* 🔥 MODAL */
+.certificate-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.7);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+}
+
+/* CONTENT */
+/* .modal-content {
+    position: relative;
+    background: red;
+    padding: 20px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+} */
+
+/* IMAGE CENTER */
+.modal-img-center {
+    width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+/* TITLE */
+.modal-title {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* CLOSE */
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: black;
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 50%;
+    cursor: pointer;
+}

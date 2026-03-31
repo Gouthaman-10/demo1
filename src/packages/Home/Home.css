@@ -16,13 +16,20 @@
 }
 
 .home-title {
-    font-size: var(--h1-font-size);
+    font-size: var(--h2-font-size);
     padding-left: 4rem;
     position: relative;
 }
 
 .home-title span {
     color: var(--first-color);
+    font-size: var(--h1-font-size);
+}
+
+.home-title p {
+    font-size: var(--h1-font-size);
+    padding-left: 5rem;
+
 }
 
 .home-title::before {
